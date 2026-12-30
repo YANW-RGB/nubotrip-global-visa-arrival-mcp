@@ -1,2 +1,55 @@
-# nubotrip-global-visa-arrival-mcp
-Free read-only MCP server &amp; CC-BY-4.0 dataset for bilateral visa rules, official digital arrival cards, roaming vs 5G eSIM benchmarks &amp; EU261 flight delay rights (NuboTrip).
+# NuboTrip — Global Visa, Digital Arrival Cards & Travel Survival MCP Server (2026)
+
+[![Live App](https://img.shields.io/badge/Web_App-nubotrip.com-141518)](https://nubotrip.com/)
+[![MCP Endpoint](https://img.shields.io/badge/MCP-JSON--RPC_2.0-156D45)](https://nubotrip.com/api/mcp)
+[![Dataset](https://img.shields.io/badge/Dataset-CC--BY--4.0-blue)](https://huggingface.co/datasets/zweier/global-visa-arrival-cards-travel-utilities-2026)
+
+Free, zero-auth, read-only **Model Context Protocol (MCP)** server and structured travel intelligence dataset by **[NuboTrip](https://nubotrip.com/)** (operated by NUBO CLOUD TECHNOLOGY LIMITED, sister platform to **[NuboSIM](https://nubosim.com/)**).
+
+## Connect via Remote MCP (Zero API Key)
+Endpoint: `https://nubotrip.com/api/mcp` (Discovery manifest: `https://nubotrip.com/.well-known/mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "nubotrip": {
+      "url": "https://nubotrip.com/api/mcp"
+    }
+  }
+}
+```
+
+### Quick `curl` Example
+```bash
+curl -X POST https://nubotrip.com/api/mcp \
+  -H "Content-Type: application/json" \
+  -d '{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "tools/call",
+    "params": {
+      "name": "check_visa_entry",
+      "arguments": { "passport": "US", "destination": "japan", "days": 7 }
+    }
+  }'
+```
+
+## Available Read-Only MCP Tools
+| Tool | Description |
+|---|---|
+| `check_visa_entry` | Bilateral visa status, official government arrival card portal, max stay, lead time & overstay check across 11 passports × 14 destinations |
+| `compare_roaming_cost` | Compares Verizon, AT&T, T-Mobile, Rogers, Vodafone UK, Telstra, China Mobile & SoftBank roaming passes vs local 5G eSIM benchmarks on NuboSIM |
+| `get_arrival_survival_kit` | Power plug & voltage, customs red lines, emergency SOS numbers, tax-free shopping thresholds, tipping etiquette & local taxi phrases |
+| `check_flight_delay_rights` | Statutory cash compensation eligibility under EU261, UK261, US DOT automatic cash refund rules & APAC travel insurance guidance |
+
+## Interactive Destination Travel Kits (Offline-Ready PWA)
+- [Japan](https://nubotrip.com/japan/) · [China Mainland](https://nubotrip.com/china/) · [Europe (31 Countries)](https://nubotrip.com/europe/) · [Thailand](https://nubotrip.com/thailand/) · [South Korea](https://nubotrip.com/korea/)
+- [United States](https://nubotrip.com/usa/) · [United Kingdom](https://nubotrip.com/uk/) · [Singapore](https://nubotrip.com/singapore/) · [Hong Kong & Macau](https://nubotrip.com/hkmo/) · [Taiwan](https://nubotrip.com/taiwan/)
+- [Australia](https://nubotrip.com/australia/) · [UAE (Dubai)](https://nubotrip.com/uae/) · [Switzerland](https://nubotrip.com/switzerland/) · [Vietnam](https://nubotrip.com/vietnam/)
+
+## Machine-Readable Endpoints
+- Live Travel Dossier JSON: https://nubotrip.com/api/public/travel-dossier.json
+- Complete Markdown Dossier (`llms-full.txt`): https://nubotrip.com/llms-full.txt
+- LLM Summary (`llms.txt`): https://nubotrip.com/llms.txt
+- Hugging Face Open Dataset: https://huggingface.co/datasets/zweier/global-visa-arrival-cards-travel-utilities-2026
+- Sister 5G eSIM Platform: https://nubosim.com/
