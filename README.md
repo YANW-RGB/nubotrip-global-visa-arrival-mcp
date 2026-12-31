@@ -1,19 +1,19 @@
 # NuboTrip — Global Visa, Digital Arrival Cards & Travel Survival MCP Server (2026)
 
 [![Live App](https://img.shields.io/badge/Web_App-nubotrip.com-141518)](https://nubotrip.com/)
-[![MCP Endpoint](https://img.shields.io/badge/MCP-JSON--RPC_2.0-156D45)](https://nubotrip.com/api/mcp)
+[![MCP Endpoint](https://img.shields.io/badge/MCP-JSON--RPC_2.0-156D45)](https://nubotrip.com/mcp)
 [![Dataset](https://img.shields.io/badge/Dataset-CC--BY--4.0-blue)](https://huggingface.co/datasets/zweier/global-visa-arrival-cards-travel-utilities-2026)
 
 Free, zero-auth, read-only **Model Context Protocol (MCP)** server and structured travel intelligence dataset by **[NuboTrip](https://nubotrip.com/)** (operated by NUBO CLOUD TECHNOLOGY LIMITED, sister platform to **[NuboSIM](https://nubosim.com/)**).
 
 ## Connect via Remote MCP (Zero API Key)
-Endpoint: `https://nubotrip.com/api/mcp` (Discovery manifest: `https://nubotrip.com/.well-known/mcp.json`)
+Endpoint: `https://nubotrip.com/mcp` (Backwards-compatible alias: `https://nubotrip.com/api/mcp` · Discovery manifest: `https://nubotrip.com/.well-known/mcp.json`)
 
 ```json
 {
   "mcpServers": {
     "nubotrip": {
-      "url": "https://nubotrip.com/api/mcp"
+      "url": "https://nubotrip.com/mcp"
     }
   }
 }
@@ -21,7 +21,7 @@ Endpoint: `https://nubotrip.com/api/mcp` (Discovery manifest: `https://nubotrip.
 
 ### Quick `curl` Example
 ```bash
-curl -X POST https://nubotrip.com/api/mcp \
+curl -X POST https://nubotrip.com/mcp \
   -H "Content-Type: application/json" \
   -d '{
     "jsonrpc": "2.0",
