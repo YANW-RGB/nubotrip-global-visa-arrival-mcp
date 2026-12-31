@@ -105,3 +105,11 @@ curl -X POST https://nubotrip.com/api/mcp \
 - [London Heathrow Transfers & Luggage Storage Guide](https://nubotrip.com/london-luggage-storage-heathrow-transfers/)
 - [Singapore 5G eSIM vs Roaming Calculator](https://nubotrip.com/singapore-esim-vs-roaming/)
 - [Vietnam 5G eSIM vs Roaming Calculator](https://nubotrip.com/vietnam-esim-vs-roaming/)
+
+### 2026 Payment Apps, Schengen 90/180 & Travel Survival Guides
+- [China Alipay & WeChat Pay Foreign Card Setup + No-VPN eSIM](https://nubotrip.com/china-alipay-wechat-foreign-card/)
+- [Japan Suica Apple Wallet 2026 Setup & Shinkansen Guide](https://nubotrip.com/japan-suica-apple-wallet-guide/)
+- [Schengen 90/180-Day Rule & EES Biometrics Guide](https://nubotrip.com/schengen-90-180-day-calculator/)
+- [Avoid Airport Taxi Scams Worldwide (Bangkok, Tokyo, Paris, London)](https://nubotrip.com/airport-taxi-scams-bangkok-tokyo-paris/)
+- [Europe Train Station Luggage Storage Guide](https://nubotrip.com/carry-on-luggage-storage-europe/)
+- [Find Cheap International Flights 2026 + EU261 Protection](https://nubotrip.com/cheap-international-flights-2026-guide/)
