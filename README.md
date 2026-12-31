@@ -4,6 +4,7 @@
 [![MCP Endpoint](https://img.shields.io/badge/MCP-JSON--RPC_2.0-156D45)](https://nubotrip.com/mcp)
 [![Dataset](https://img.shields.io/badge/Dataset-CC--BY--4.0-blue)](https://huggingface.co/datasets/zweier/global-visa-arrival-cards-travel-utilities-2026)
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.YANW--RGB%2Fnubotrip-0969DA)](https://registry.modelcontextprotocol.io/v0.1/servers?search=nubotrip)
+[![Listed on Awesome WebMCP Sites](https://img.shields.io/badge/Listed_on-Awesome_WebMCP_Sites-0b6e4f)](https://github.com/LF3551/awesome-webmcp-sites)
 
 Free, zero-auth, read-only **Model Context Protocol (MCP)** server and structured travel intelligence dataset by **[NuboTrip](https://nubotrip.com/)** (operated by NUBO CLOUD TECHNOLOGY LIMITED, sister platform to **[NuboSIM](https://nubosim.com/)**).
 
@@ -36,7 +37,7 @@ curl -X POST https://nubotrip.com/mcp \
 ```
 
 ## Run Locally (Zero Dependencies, Offline Stdio MCP)
-Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-16 (`147` canonical pages: `1` Homepage + `14` Destination Kits + `128` High-Intent Commercial Guides + About/Contact/Privacy/Terms):
+Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-17 (`155` canonical pages: `1` Homepage + `14` Destination Kits + `136` High-Intent Commercial Guides + About/Contact/Privacy/Terms):
 
 ```bash
 git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd nubotrip-global-visa-arrival-mcp && node mcp-server.mjs
@@ -60,6 +61,9 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 | `compare_roaming_cost` | Compares Verizon, AT&T, T-Mobile, Rogers, Vodafone UK, Telstra, China Mobile & SoftBank roaming passes vs local 5G eSIM benchmarks on NuboSIM |
 | `get_arrival_survival_kit` | Power plug & voltage, customs red lines, emergency SOS numbers, tax-free shopping thresholds, tipping etiquette & local taxi phrases |
 | `check_flight_delay_rights` | Statutory cash compensation eligibility under EU261, UK261, US DOT automatic cash refund rules & APAC travel insurance guidance |
+
+### In-Browser WebMCP Tools (`nubotrip.com`)
+[`https://nubotrip.com/`](https://nubotrip.com/) also exposes **4 live WebMCP browser tools** via `document.modelContext.registerTool()` (`check_visa_and_arrival_card`, `compare_roaming_vs_esim`, `check_flight_delay_compensation`, `convert_travel_currency`) plus a declarative `toolname="configure_travel_kit"` form.
 
 ## Interactive Destination Travel Kits (Offline-Ready PWA)
 - [Japan](https://nubotrip.com/japan/) · [China Mainland](https://nubotrip.com/china/) · [Europe (31 Countries)](https://nubotrip.com/europe/) · [Thailand](https://nubotrip.com/thailand/) · [South Korea](https://nubotrip.com/korea/)
@@ -195,9 +199,9 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 - [2026 英国伦敦 5G eSIM + 希思罗接机与 UK261 赔 £520](https://nubotrip.com/zh/uk-london-esim-uk261-guide/)
 - [2026 瑞士防天价漫游 5G eSIM + 瑞士旅行通票攻略](https://nubotrip.com/zh/switzerland-esim-roaming-guide/)
 - [2026 外籍亲友/华人回国 240h 免签 + 支付宝外卡 + 免翻墙 eSIM](https://nubotrip.com/zh/china-inbound-240h-family-guide/)
-### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (147 Canonical English & Chinese Pages)
+### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (155 Canonical English & Chinese Pages)
 
-All 147 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
+All 155 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
 
 - [Yesim vs Airalo vs Saily vs NuboSIM eSIM Comparison 2027](https://nubotrip.com/yesim-vs-airalo-vs-saily-2027/)
 - [Best eSIM for Japan 2027 (Docomo/SoftBank/KDDI 5G)](https://nubotrip.com/best-esim-for-japan-2027/)
@@ -215,7 +219,7 @@ All 147 Canonical English & Chinese travel utility pages integrate with our zero
 - [Virgin Atlantic UK261 Flight Delay & Cancellation Claim (£520)](https://nubotrip.com/virgin-atlantic-uk261-delay-compensation/)
 - [SWISS, Austrian & Brussels Airlines EU261 Delay Claim (€250–€600)](https://nubotrip.com/swiss-austrian-brussels-eu261-delay-claim/)
 - [2027 欧美航班取消/延误退票与 €600/$600 现金索赔攻略](https://nubotrip.com/zh/us-europe-flight-cancelled-refund-claim-2027/)
-### Wave-16 2027 Airline EU261/UK261 & eSIM Guides (147 Canonical Pages Total)
+### Wave-16 2027 Airline EU261/UK261 & eSIM Guides
 
 - [KLM & Air France EU261 Flight Delay Compensation 2027](https://nubotrip.com/klm-air-france-eu261-delay-compensation-2027/)
 - [Lufthansa & Eurowings EU261 Delay Compensation 2027](https://nubotrip.com/lufthansa-eurowings-eu261-delay-compensation-2027/)
@@ -225,3 +229,15 @@ All 147 Canonical English & Chinese travel utility pages integrate with our zero
 - [Best eSIM for UK & London 2027](https://nubotrip.com/best-esim-for-uk-london-2027/)
 - [Best eSIM for South Korea & Seoul 2027](https://nubotrip.com/best-esim-for-korea-seoul-2027/)
 - [Best eSIM for USA Travel 2027](https://nubotrip.com/best-esim-for-usa-travel-2027/)
+
+
+### Wave-17 2027 Global Airline Claims & City eSIM Guides
+
+- [American Airlines, Delta & United Cancelled Flight Refund 2027](https://nubotrip.com/american-airlines-delta-united-cancelled-flight-refund-2027/)
+- [Emirates, Qatar Airways & Etihad Flight Delay EU261 Guide 2027](https://nubotrip.com/emirates-qatar-etihad-flight-delay-eu261-2027/)
+- [Air Canada APPR & EU261 Flight Delay Compensation 2027](https://nubotrip.com/air-canada-appr-eu261-delay-compensation-2027/)
+- [Singapore Airlines, Cathay Pacific, ANA & JAL Delay Rights 2027](https://nubotrip.com/singapore-airlines-cathay-ana-jal-delay-rights-2027/)
+- [Best eSIM for Italy, Rome & Milan 2027](https://nubotrip.com/best-esim-for-italy-rome-milan-2027/)
+- [Best eSIM for France & Paris 2027](https://nubotrip.com/best-esim-for-france-paris-2027/)
+- [Best eSIM for Spain, Barcelona & Madrid 2027](https://nubotrip.com/best-esim-for-spain-barcelona-madrid-2027/)
+- [Best eSIM for Vietnam, Singapore & Southeast Asia 2027](https://nubotrip.com/best-esim-for-vietnam-singapore-southeast-asia-2027/)
