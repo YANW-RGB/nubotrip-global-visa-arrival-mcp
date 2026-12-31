@@ -126,3 +126,17 @@ curl -X POST https://nubotrip.com/api/mcp \
 - [Hong Kong & Macau 5G eSIM vs Roaming 2026](https://nubotrip.com/hong-kong-esim-vs-roaming/)
 - [Dubai & UAE 5G eSIM 2026: WhatsApp Calls & Transfers](https://nubotrip.com/dubai-esim-whatsapp-calling-guide/)
 - [Schengen Visa Insurance Letter (€30,000) Instant PDF 2026](https://nubotrip.com/schengen-visa-insurance-letter-2026/)
+
+### 2026 European & APAC Airport Transfer, Luggage & Airline Compensation Guides
+- [Barcelona (BCN) Airport Transfer, Luggage & Spain eSIM 2026](https://nubotrip.com/barcelona-bcn-airport-transfer-luggage/)
+- [Amsterdam Schiphol (AMS) Transfer, Luggage & eSIM 2026](https://nubotrip.com/amsterdam-schiphol-transfer-luggage-esim/)
+- [Madrid Barajas (MAD) €33 Taxi, Luggage & Spain eSIM 2026](https://nubotrip.com/madrid-barajas-airport-transfer-luggage/)
+- [Milan Malpensa (MXP) Transfer, Luggage & Italy eSIM 2026](https://nubotrip.com/milan-malpensa-transfer-luggage-esim/)
+- [Lisbon (LIS) Airport Transfer, Luggage & Portugal eSIM 2026](https://nubotrip.com/lisbon-airport-transfer-luggage-esim/)
+- [Athens (ATH) Airport Transfer, Piraeus Port Luggage & eSIM](https://nubotrip.com/athens-airport-transfer-ferry-luggage/)
+- [Zurich (ZRH) & Geneva (GVA) Transfer, Rail Pass & eSIM 2026](https://nubotrip.com/zurich-geneva-airport-transfer-esim/)
+- [Singapore Changi (SIN) Transfer, Jewel Luggage & 5G eSIM](https://nubotrip.com/singapore-changi-airport-transfer-luggage/)
+- [Phuket (HKT) & Chiang Mai Transfers, TDAC & 5G eSIM 2026](https://nubotrip.com/phuket-chiang-mai-airport-transfer-esim/)
+- [Narita (NRT) vs Haneda (HND) to Tokyo Transfer & eSIM 2026](https://nubotrip.com/narita-vs-haneda-airport-transfer-2026/)
+- [Iberia, TAP & Aer Lingus Delay Claim 2026: Up to €600](https://nubotrip.com/iberia-tap-aer-lingus-delay-claim/)
+- [Turkish Airlines Delay Claim 2026: EU261 & SHY-Passenger](https://nubotrip.com/turkish-airlines-shy-passenger-compensation/)
