@@ -97,3 +97,11 @@ curl -X POST https://nubotrip.com/api/mcp \
 - [UK 5G eSIM vs Roaming Calculator (London & Europe)](https://nubotrip.com/uk-esim-vs-roaming/)
 - [Tokyo Luggage Storage & Airport Transfers (Shinjuku/NRT)](https://nubotrip.com/tokyo-luggage-storage-transfers/)
 - [Bangkok BKK Airport Transfer, Luggage & 5G eSIM Guide](https://nubotrip.com/bangkok-airport-transfer-sim/)
+
+## 2026 Digital Nomad Insurance, Connecting Flight & Hub Transfer Guides
+- [Best Digital Nomad Travel Medical Insurance 2026 (180+ Countries)](https://nubotrip.com/digital-nomad-travel-insurance-2026/)
+- [Missed Connecting Flight Compensation EU261 & UK261 (€600)](https://nubotrip.com/missed-connecting-flight-eu261/)
+- [Paris CDG Airport Transfers & Luggage Storage Guide](https://nubotrip.com/paris-luggage-storage-cdg-transfers/)
+- [London Heathrow Transfers & Luggage Storage Guide](https://nubotrip.com/london-luggage-storage-heathrow-transfers/)
+- [Singapore 5G eSIM vs Roaming Calculator](https://nubotrip.com/singapore-esim-vs-roaming/)
+- [Vietnam 5G eSIM vs Roaming Calculator](https://nubotrip.com/vietnam-esim-vs-roaming/)
