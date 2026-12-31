@@ -37,7 +37,7 @@ curl -X POST https://nubotrip.com/mcp \
 ```
 
 ## Run Locally (Zero Dependencies, Offline Stdio MCP)
-Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-17 (`155` canonical pages: `1` Homepage + `14` Destination Kits + `136` High-Intent Commercial Guides + About/Contact/Privacy/Terms):
+Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-18 (`163` canonical pages: `1` Homepage + `14` Destination Kits + `144` High-Intent Commercial Guides including `20` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
 
 ```bash
 git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd nubotrip-global-visa-arrival-mcp && node mcp-server.mjs
@@ -199,9 +199,9 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 - [2026 英国伦敦 5G eSIM + 希思罗接机与 UK261 赔 £520](https://nubotrip.com/zh/uk-london-esim-uk261-guide/)
 - [2026 瑞士防天价漫游 5G eSIM + 瑞士旅行通票攻略](https://nubotrip.com/zh/switzerland-esim-roaming-guide/)
 - [2026 外籍亲友/华人回国 240h 免签 + 支付宝外卡 + 免翻墙 eSIM](https://nubotrip.com/zh/china-inbound-240h-family-guide/)
-### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (155 Canonical English & Chinese Pages)
+### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (163 Canonical English & Chinese Pages)
 
-All 155 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
+All 163 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
 
 - [Yesim vs Airalo vs Saily vs NuboSIM eSIM Comparison 2027](https://nubotrip.com/yesim-vs-airalo-vs-saily-2027/)
 - [Best eSIM for Japan 2027 (Docomo/SoftBank/KDDI 5G)](https://nubotrip.com/best-esim-for-japan-2027/)
@@ -241,3 +241,13 @@ All 155 Canonical English & Chinese travel utility pages integrate with our zero
 - [Best eSIM for France & Paris 2027](https://nubotrip.com/best-esim-for-france-paris-2027/)
 - [Best eSIM for Spain, Barcelona & Madrid 2027](https://nubotrip.com/best-esim-for-spain-barcelona-madrid-2027/)
 - [Best eSIM for Vietnam, Singapore & Southeast Asia 2027](https://nubotrip.com/best-esim-for-vietnam-singapore-southeast-asia-2027/)
+### Wave-18 2027 Native Chinese Outbound Guides (中文出境攻略)
+
+- [2026年11月日本免税新政（出境核验退税）全攻略](https://nubotrip.com/zh/japan-tax-free-2026-nov-reform-guide/)
+- [2027 欧洲法意西 5G eSIM + 门票预约与防盗攻略](https://nubotrip.com/zh/europe-france-italy-spain-esim-tickets-2027/)
+- [2027 美国东西岸 5G eSIM + ESTA 入境与医疗险攻略](https://nubotrip.com/zh/usa-west-east-esim-esta-insurance-2027/)
+- [2027 澳大利亚与新西兰 5G eSIM + ETA 电子签与生物检疫攻略](https://nubotrip.com/zh/australia-new-zealand-esim-eta-2027/)
+- [2027 迪拜阿联酋免签 + DXB 机场接机与 5G eSIM 攻略](https://nubotrip.com/zh/dubai-uae-visa-free-esim-transfer-2027/)
+- [2027 越南电子签 E-Visa + Grab 打车与 5G eSIM 攻略](https://nubotrip.com/zh/vietnam-evisa-esim-grab-2027/)
+- [2027 港澳台出行 5G eSIM + 八达通与高铁通票攻略](https://nubotrip.com/zh/hk-macau-taiwan-esim-pass-2027/)
+- [荷航、法航与汉莎航班延误/取消赔付 €600 索赔攻略](https://nubotrip.com/zh/klm-airfrance-lufthansa-delay-claim-600-eur/)
