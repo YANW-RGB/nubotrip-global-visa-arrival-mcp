@@ -153,3 +153,14 @@ curl -X POST https://nubotrip.com/api/mcp \
 - [SAS, Finnair & SWISS Flight Delay Claim 2026: Up to €600](https://nubotrip.com/sas-finnair-swiss-flight-delay-claim/)
 - [Flight Cancelled <14 Days Before Departure? €600 Cash Guide](https://nubotrip.com/eu-flight-cancelled-less-than-14-days/)
 - [Best Asia Multi-Country 5G eSIM 2026 (Japan, Korea, China)](https://nubotrip.com/best-esim-multiple-countries-asia-2026/)
+
+
+### 2026–2027 Airline Strike, Baggage, Winter Delay & New Year Guides
+- [easyJet Strike Compensation 2026–2027: Claim €400 / £350](https://nubotrip.com/easyjet-strike-compensation-claim/)
+- [Airline Strike Compensation 2026: Crew vs ATC Strike (€600)](https://nubotrip.com/airline-strike-eu261-compensation-guide/)
+- [Delayed or Lost Luggage Claim 2026: Up to €1,600 Receipts](https://nubotrip.com/delayed-luggage-compensation-montreal-convention/)
+- [Missed Connecting Flight Rights 2026: Hotel & €600 Cash](https://nubotrip.com/missed-flight-connection-compensation-guide/)
+- [Winter Storm Flight Delay Rights 2026: Free Hotel & Refunds](https://nubotrip.com/winter-weather-flight-delay-hotel-rights/)
+- [Best Europe 5G eSIM 2027: UK, France, Italy & Switzerland](https://nubotrip.com/new-year-europe-esim-vs-roaming-2027/)
+- [Japan Travel Kit 2027: Visit Japan Web, Suica & 5G eSIM](https://nubotrip.com/japan-travel-esim-visit-japan-web-2027/)
+- [China 240-Hour Visa-Free Transit 2027: Alipay & No-VPN eSIM](https://nubotrip.com/china-240-hour-visa-free-transit-2027/)
