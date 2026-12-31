@@ -53,3 +53,14 @@ curl -X POST https://nubotrip.com/api/mcp \
 - LLM Summary (`llms.txt`): https://nubotrip.com/llms.txt
 - Hugging Face Open Dataset: https://huggingface.co/datasets/zweier/global-visa-arrival-cards-travel-utilities-2026
 - Sister 5G eSIM Platform: https://nubosim.com/
+
+## 2026 High-Intent Entry & Flight Compensation Guides
+- [Thailand TDAC 2026 Free Official Portal Guide](https://nubotrip.com/thailand-tdac/)
+- [Visit Japan Web 2026 Customs & Immigration QR Guide](https://nubotrip.com/visit-japan-web/)
+- [China 240-Hour Visa-Free Transit (2026 Eligible Countries & Ports)](https://nubotrip.com/china-240-hour-visa-free/)
+- [EU261 & UK261 Flight Delay Compensation Calculator (€250–€600)](https://nubotrip.com/eu261-flight-delay-calculator/)
+- [South Korea e-Arrival Card & K-ETA 2026 Guide](https://nubotrip.com/korea-arrival-card/)
+- [Schengen 90/180 Rule & ETIAS 2026 Timeline](https://nubotrip.com/schengen-etias-2026/)
+- [Offline Airplane-Mode Travel Utility PWA (Pass, Taxi Card, FX)](https://nubotrip.com/app-preview/app/)
+- [Machine-Readable Full Dossier (llms-full.txt)](https://nubotrip.com/llms-full.txt)
+- Live MCP Endpoint: https://nubotrip.com/mcp
