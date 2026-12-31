@@ -36,7 +36,7 @@ curl -X POST https://nubotrip.com/mcp \
 ```
 
 ## Run Locally (Zero Dependencies, Offline Stdio MCP)
-Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-15 (`139` canonical pages):
+Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-16 (`147` canonical pages: `1` Homepage + `14` Destination Kits + `128` High-Intent Commercial Guides + About/Contact/Privacy/Terms):
 
 ```bash
 git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd nubotrip-global-visa-arrival-mcp && node mcp-server.mjs
@@ -195,9 +195,9 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 - [2026 英国伦敦 5G eSIM + 希思罗接机与 UK261 赔 £520](https://nubotrip.com/zh/uk-london-esim-uk261-guide/)
 - [2026 瑞士防天价漫游 5G eSIM + 瑞士旅行通票攻略](https://nubotrip.com/zh/switzerland-esim-roaming-guide/)
 - [2026 外籍亲友/华人回国 240h 免签 + 支付宝外卡 + 免翻墙 eSIM](https://nubotrip.com/zh/china-inbound-240h-family-guide/)
-### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (131 Canonical English & Chinese Pages)
+### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (147 Canonical English & Chinese Pages)
 
-All 131 canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
+All 147 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
 
 - [Yesim vs Airalo vs Saily vs NuboSIM eSIM Comparison 2027](https://nubotrip.com/yesim-vs-airalo-vs-saily-2027/)
 - [Best eSIM for Japan 2027 (Docomo/SoftBank/KDDI 5G)](https://nubotrip.com/best-esim-for-japan-2027/)
@@ -215,3 +215,13 @@ All 131 canonical English & Chinese travel utility pages integrate with our zero
 - [Virgin Atlantic UK261 Flight Delay & Cancellation Claim (£520)](https://nubotrip.com/virgin-atlantic-uk261-delay-compensation/)
 - [SWISS, Austrian & Brussels Airlines EU261 Delay Claim (€250–€600)](https://nubotrip.com/swiss-austrian-brussels-eu261-delay-claim/)
 - [2027 欧美航班取消/延误退票与 €600/$600 现金索赔攻略](https://nubotrip.com/zh/us-europe-flight-cancelled-refund-claim-2027/)
+### Wave-16 2027 Airline EU261/UK261 & eSIM Guides (147 Canonical Pages Total)
+
+- [KLM & Air France EU261 Flight Delay Compensation 2027](https://nubotrip.com/klm-air-france-eu261-delay-compensation-2027/)
+- [Lufthansa & Eurowings EU261 Delay Compensation 2027](https://nubotrip.com/lufthansa-eurowings-eu261-delay-compensation-2027/)
+- [easyJet & Ryanair UK261 / EU261 Delay Claim 2027](https://nubotrip.com/easyjet-ryanair-uk261-eu261-delay-claim-2027/)
+- [Wizz Air & Vueling EU261 Compensation 2027](https://nubotrip.com/wizz-air-vueling-eu261-compensation-2027/)
+- [T-Mobile International Roaming vs eSIM 2027](https://nubotrip.com/t-mobile-international-roaming-vs-esim-2027/)
+- [Best eSIM for UK & London 2027](https://nubotrip.com/best-esim-for-uk-london-2027/)
+- [Best eSIM for South Korea & Seoul 2027](https://nubotrip.com/best-esim-for-korea-seoul-2027/)
+- [Best eSIM for USA Travel 2027](https://nubotrip.com/best-esim-for-usa-travel-2027/)
