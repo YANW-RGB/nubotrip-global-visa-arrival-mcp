@@ -72,3 +72,10 @@ curl -X POST https://nubotrip.com/api/mcp \
 - [Singapore SG Arrival Card (SGAC) 2026 Free Portal](https://nubotrip.com/singapore-sg-arrival-card/)
 - [Vietnam Official E-Visa 2026 Portal ($25)](https://nubotrip.com/vietnam-evisa-2026/)
 - [Taiwan Online Arrival Card (TWAC) 2026 Guide](https://nubotrip.com/taiwan-arrival-card/)
+### 2026 UK261, eSIM Cost & Official ETA/ESTA Guides
+- [UK261 Flight Delay Compensation Calculator (£220–£520, 6-Year Retroactive)](https://nubotrip.com/uk261-flight-delay-compensation/)
+- [Thailand 5G eSIM vs Roaming Cost Calculator (~$4/7d)](https://nubotrip.com/thailand-esim-vs-roaming/)
+- [Europe 31-Country 5G eSIM vs Roaming Calculator (Incl. Switzerland & UK)](https://nubotrip.com/europe-esim-vs-roaming/)
+- [UK ETA 2026 Official £16 App Guide](https://nubotrip.com/uk-eta-2026/)
+- [US ESTA 2026 Official $21 CBP Portal & USA Medical Cover](https://nubotrip.com/us-esta-2026/)
+- [Australia ETA (Subclass 601) 2026 Official A$20 App & Biosecurity Guide](https://nubotrip.com/australia-eta-2026/)
