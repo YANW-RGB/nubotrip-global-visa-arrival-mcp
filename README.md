@@ -35,6 +35,24 @@ curl -X POST https://nubotrip.com/mcp \
   }'
 ```
 
+## Run Locally (Zero Dependencies, Offline Stdio MCP)
+Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-15 (`139` canonical pages):
+
+```bash
+git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd nubotrip-global-visa-arrival-mcp && node mcp-server.mjs
+```
+
+```json
+{
+  "mcpServers": {
+    "nubotrip-local": {
+      "command": "node",
+      "args": ["/path/to/nubotrip-global-visa-arrival-mcp/mcp-server.mjs"]
+    }
+  }
+}
+```
+
 ## Available Read-Only MCP Tools
 | Tool | Description |
 |---|---|
