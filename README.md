@@ -3,6 +3,8 @@
 [![Live App](https://img.shields.io/badge/Web_App-nubotrip.com-141518)](https://nubotrip.com/)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-JSON--RPC_2.0-156D45)](https://nubotrip.com/api/mcp)
 [![Dataset](https://img.shields.io/badge/Dataset-CC--BY--4.0-blue)](https://huggingface.co/datasets/zweier/global-visa-arrival-cards-travel-utilities-2026)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yanw-rgb-nubotrip-global-visa-arrival-mcp-3a4031da/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yanw-rgb-nubotrip-global-visa-arrival-mcp-3a4031da)
+
 
 Free, zero-auth, read-only **Model Context Protocol (MCP)** server and structured travel intelligence dataset by **[NuboTrip](https://nubotrip.com/)** (operated by NUBO CLOUD TECHNOLOGY LIMITED, sister platform to **[NuboSIM](https://nubosim.com/)**).
 
