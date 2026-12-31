@@ -37,7 +37,7 @@ curl -X POST https://nubotrip.com/mcp \
 ```
 
 ## Run Locally (Zero Dependencies, Offline Stdio MCP)
-Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-18 (`163` canonical pages: `1` Homepage + `14` Destination Kits + `144` High-Intent Commercial Guides including `20` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
+Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-19 (`171` canonical pages: `1` Homepage + `14` Destination Kits + `152` High-Intent EN/ZH Commercial Guides including `20` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
 
 ```bash
 git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd nubotrip-global-visa-arrival-mcp && node mcp-server.mjs
@@ -63,7 +63,7 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 | `check_flight_delay_rights` | Statutory cash compensation eligibility under EU261, UK261, US DOT automatic cash refund rules & APAC travel insurance guidance |
 
 ### In-Browser WebMCP Tools (`nubotrip.com`)
-[`https://nubotrip.com/`](https://nubotrip.com/) also exposes **4 live WebMCP browser tools** via `document.modelContext.registerTool()` (`check_visa_and_arrival_card`, `compare_roaming_vs_esim`, `check_flight_delay_compensation`, `convert_travel_currency`) plus a declarative `toolname="configure_travel_kit"` form.
+[`https://nubotrip.com/`](https://nubotrip.com/) also exposes **5 live WebMCP browser tools** (listed on [Awesome WebMCP Sites](https://github.com/LF3551/awesome-webmcp-sites)): 4 imperative tools via `document.modelContext.registerTool()` (`check_visa_and_arrival_card`, `compare_roaming_vs_esim`, `check_flight_delay_compensation`, `convert_travel_currency`) plus 1 declarative `toolname="configure_travel_kit"` form.  **14 Live Travel Partners**: Yesim, Saily, Airalo, Klook, KKday, Tiqets, Go City, Welcome Pickups, Radical Storage, SafetyWing, AirHelp, Compensair, Aviasales, and Kiwi.com.
 
 ## Interactive Destination Travel Kits (Offline-Ready PWA)
 - [Japan](https://nubotrip.com/japan/) · [China Mainland](https://nubotrip.com/china/) · [Europe (31 Countries)](https://nubotrip.com/europe/) · [Thailand](https://nubotrip.com/thailand/) · [South Korea](https://nubotrip.com/korea/)
@@ -199,9 +199,9 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 - [2026 英国伦敦 5G eSIM + 希思罗接机与 UK261 赔 £520](https://nubotrip.com/zh/uk-london-esim-uk261-guide/)
 - [2026 瑞士防天价漫游 5G eSIM + 瑞士旅行通票攻略](https://nubotrip.com/zh/switzerland-esim-roaming-guide/)
 - [2026 外籍亲友/华人回国 240h 免签 + 支付宝外卡 + 免翻墙 eSIM](https://nubotrip.com/zh/china-inbound-240h-family-guide/)
-### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (163 Canonical English & Chinese Pages)
+### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (171 Canonical English & Chinese Pages)
 
-All 163 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
+All 171 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
 
 - [Yesim vs Airalo vs Saily vs NuboSIM eSIM Comparison 2027](https://nubotrip.com/yesim-vs-airalo-vs-saily-2027/)
 - [Best eSIM for Japan 2027 (Docomo/SoftBank/KDDI 5G)](https://nubotrip.com/best-esim-for-japan-2027/)
@@ -251,3 +251,13 @@ All 163 Canonical English & Chinese travel utility pages integrate with our zero
 - [2027 越南电子签 E-Visa + Grab 打车与 5G eSIM 攻略](https://nubotrip.com/zh/vietnam-evisa-esim-grab-2027/)
 - [2027 港澳台出行 5G eSIM + 八达通与高铁通票攻略](https://nubotrip.com/zh/hk-macau-taiwan-esim-pass-2027/)
 - [荷航、法航与汉莎航班延误/取消赔付 €600 索赔攻略](https://nubotrip.com/zh/klm-airfrance-lufthansa-delay-claim-600-eur/)
+### Wave-19 2027 Carrier Roaming, eSIM Comparisons, Airline Claims & Destination Guides
+
+- [Airalo vs Saily vs Nomad vs Yesim eSIM (2027 Comparison)](https://nubotrip.com/airalo-vs-saily-vs-nomad-esim-2027/)
+- [UK Carrier Roaming (EE, Vodafone, Three, O2) vs 5G eSIM 2027](https://nubotrip.com/vodafone-o2-ee-three-uk-roaming-vs-esim-2027/)
+- [Canada Roaming (Rogers, Bell, Telus) vs 5G eSIM 2027](https://nubotrip.com/rogers-bell-telus-roam-like-home-vs-esim-2027/)
+- [Australia Roaming (Telstra, Optus, Vodafone) vs 5G eSIM 2027](https://nubotrip.com/telstra-optus-vodafone-australia-roaming-vs-esim-2027/)
+- [Jet2, TUI Airways & Norwegian Flight Delay Claim 2027 (UK261/EU261)](https://nubotrip.com/jet2-tui-norwegian-eu261-uk261-delay-claim-2027/)
+- [Overnight Flight Delay Hotel, Meal Voucher & Cash Rights (EU261 2027)](https://nubotrip.com/flight-delayed-overnight-hotel-meal-vouchers-eu261-2027/)
+- [Best 5G eSIM for Switzerland Ski, Zurich & Geneva 2027](https://nubotrip.com/best-esim-for-switzerland-ski-zurich-geneva-2027/)
+- [Best 5G eSIM for Australia (Sydney & Melbourne) + ETA 2027](https://nubotrip.com/best-esim-for-australia-sydney-melbourne-2027/)
