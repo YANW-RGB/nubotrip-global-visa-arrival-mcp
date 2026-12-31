@@ -64,3 +64,11 @@ curl -X POST https://nubotrip.com/api/mcp \
 - [Offline Airplane-Mode Travel Utility PWA (Pass, Taxi Card, FX)](https://nubotrip.com/app-preview/app/)
 - [Machine-Readable Full Dossier (llms-full.txt)](https://nubotrip.com/llms-full.txt)
 - Live MCP Endpoint: https://nubotrip.com/mcp
+
+### 2026 Destination eSIM, Insurance & Visa Portal Guides
+- [Japan 5G eSIM vs Roaming Calculator](https://nubotrip.com/japan-esim-vs-roaming/)
+- [China 5G eSIM Without VPN (Google/WhatsApp/Gmail)](https://nubotrip.com/china-esim-no-vpn/)
+- [Schengen Visa €30,000 Travel Insurance Requirements](https://nubotrip.com/schengen-travel-insurance-requirements/)
+- [Singapore SG Arrival Card (SGAC) 2026 Free Portal](https://nubotrip.com/singapore-sg-arrival-card/)
+- [Vietnam Official E-Visa 2026 Portal ($25)](https://nubotrip.com/vietnam-evisa-2026/)
+- [Taiwan Online Arrival Card (TWAC) 2026 Guide](https://nubotrip.com/taiwan-arrival-card/)
