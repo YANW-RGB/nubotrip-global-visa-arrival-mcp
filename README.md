@@ -79,3 +79,12 @@ curl -X POST https://nubotrip.com/api/mcp \
 - [UK ETA 2026 Official £16 App Guide](https://nubotrip.com/uk-eta-2026/)
 - [US ESTA 2026 Official $21 CBP Portal & USA Medical Cover](https://nubotrip.com/us-esta-2026/)
 - [Australia ETA (Subclass 601) 2026 Official A$20 App & Biosecurity Guide](https://nubotrip.com/australia-eta-2026/)
+
+
+### 2026 Airline Delay Claims, Airport Transfers & Regional Travel Kits
+- [Lufthansa, Ryanair & BA Flight Delay Claim (€250–€600)](https://nubotrip.com/lufthansa-ryanair-ba-delay-claim/)
+- [Switzerland 5G eSIM & EU Roaming Trap Guide](https://nubotrip.com/switzerland-esim-roaming/)
+- [Tokyo Narita & Haneda Airport Transfer Guide (N'EX / Skyliner)](https://nubotrip.com/japan-airport-transfer-guide/)
+- [South Korea 5G eSIM vs Roaming Calculator](https://nubotrip.com/korea-esim-vs-roaming/)
+- [Hong Kong & Macau 2026 Travel Kit & 5G eSIM](https://nubotrip.com/hong-kong-macau-travel-kit/)
+- [Dubai & UAE 2026 Entry Rules, DXB Transfers & 5G eSIM](https://nubotrip.com/dubai-uae-travel-kit/)
