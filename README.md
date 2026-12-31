@@ -176,3 +176,23 @@ curl -X POST https://nubotrip.com/mcp \
 - [2026 英国伦敦 5G eSIM + 希思罗接机与 UK261 赔 £520](https://nubotrip.com/zh/uk-london-esim-uk261-guide/)
 - [2026 瑞士防天价漫游 5G eSIM + 瑞士旅行通票攻略](https://nubotrip.com/zh/switzerland-esim-roaming-guide/)
 - [2026 外籍亲友/华人回国 240h 免签 + 支付宝外卡 + 免翻墙 eSIM](https://nubotrip.com/zh/china-inbound-240h-family-guide/)
+### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (131 Canonical English & Chinese Pages)
+
+All 131 canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
+
+- [Yesim vs Airalo vs Saily vs NuboSIM eSIM Comparison 2027](https://nubotrip.com/yesim-vs-airalo-vs-saily-2027/)
+- [Best eSIM for Japan 2027 (Docomo/SoftBank/KDDI 5G)](https://nubotrip.com/best-esim-for-japan-2027/)
+- [Best eSIM for China 2027 Without VPN](https://nubotrip.com/best-esim-for-china-2027-no-vpn/)
+- [Best eSIM for Europe 2027 (31 Countries incl. UK & Switzerland)](https://nubotrip.com/best-esim-for-europe-2027/)
+- [Best eSIM for Thailand 2027 (AIS/TrueMove 5G & TDAC)](https://nubotrip.com/best-esim-for-thailand-2027/)
+- [UK ETA 2027 Official App & Fee Guide (£16)](https://nubotrip.com/uk-eta-2027-guide/)
+- [EU EES Biometrics & ETIAS 2027 Entry Guide](https://nubotrip.com/eu-ees-etias-2027-entry-guide/)
+- [2027 春节出境游 5G eSIM + 免签入境与防天价漫游攻略](https://nubotrip.com/zh/spring-festival-2027-outbound-esim-guide/)
+- [Thailand DTV Digital Nomad Visa, Insurance & 5G eSIM 2027](https://nubotrip.com/thailand-dtv-digital-nomad-visa-insurance-2027/)
+- [Spain & Portugal Digital Nomad Visa Insurance 2027](https://nubotrip.com/spain-portugal-digital-nomad-visa-insurance-2027/)
+- [Japan Digital Nomad Visa (6 Months), Insurance & 5G eSIM 2027](https://nubotrip.com/japan-digital-nomad-visa-insurance-esim-2027/)
+- [Japan Ski Guide 2027: Hokkaido, Niseko Transfers & 5G eSIM](https://nubotrip.com/japan-ski-hokkaido-niseko-esim-transfer-2027/)
+- [Switzerland Alps Ski Guide 2027: eSIM Roaming Trap & Rescue Insurance](https://nubotrip.com/switzerland-ski-alps-esim-insurance-2027/)
+- [Virgin Atlantic UK261 Flight Delay & Cancellation Claim (£520)](https://nubotrip.com/virgin-atlantic-uk261-delay-compensation/)
+- [SWISS, Austrian & Brussels Airlines EU261 Delay Claim (€250–€600)](https://nubotrip.com/swiss-austrian-brussels-eu261-delay-claim/)
+- [2027 欧美航班取消/延误退票与 €600/$600 现金索赔攻略](https://nubotrip.com/zh/us-europe-flight-cancelled-refund-claim-2027/)
