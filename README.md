@@ -37,7 +37,7 @@ curl -X POST https://nubotrip.com/mcp \
 ```
 
 ## Run Locally (Zero Dependencies, Offline Stdio MCP)
-Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-19 (`171` canonical pages: `1` Homepage + `14` Destination Kits + `152` High-Intent EN/ZH Commercial Guides including `20` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
+Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-20 (`179` canonical pages: `1` Homepage + `14` Destination Kits + `160` High-Intent EN/ZH Commercial Guides including `20` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
 
 ```bash
 git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd nubotrip-global-visa-arrival-mcp && node mcp-server.mjs
@@ -199,9 +199,9 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 - [2026 英国伦敦 5G eSIM + 希思罗接机与 UK261 赔 £520](https://nubotrip.com/zh/uk-london-esim-uk261-guide/)
 - [2026 瑞士防天价漫游 5G eSIM + 瑞士旅行通票攻略](https://nubotrip.com/zh/switzerland-esim-roaming-guide/)
 - [2026 外籍亲友/华人回国 240h 免签 + 支付宝外卡 + 免翻墙 eSIM](https://nubotrip.com/zh/china-inbound-240h-family-guide/)
-### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (171 Canonical English & Chinese Pages)
+### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (179 Canonical English & Chinese Pages)
 
-All 171 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
+All 179 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
 
 - [Yesim vs Airalo vs Saily vs NuboSIM eSIM Comparison 2027](https://nubotrip.com/yesim-vs-airalo-vs-saily-2027/)
 - [Best eSIM for Japan 2027 (Docomo/SoftBank/KDDI 5G)](https://nubotrip.com/best-esim-for-japan-2027/)
@@ -261,3 +261,13 @@ All 171 Canonical English & Chinese travel utility pages integrate with our zero
 - [Overnight Flight Delay Hotel, Meal Voucher & Cash Rights (EU261 2027)](https://nubotrip.com/flight-delayed-overnight-hotel-meal-vouchers-eu261-2027/)
 - [Best 5G eSIM for Switzerland Ski, Zurich & Geneva 2027](https://nubotrip.com/best-esim-for-switzerland-ski-zurich-geneva-2027/)
 - [Best 5G eSIM for Australia (Sydney & Melbourne) + ETA 2027](https://nubotrip.com/best-esim-for-australia-sydney-melbourne-2027/)
+### Wave-20 2027 Nomad Insurance, Asia/Dubai Airport Transfers & Digital Nomad Guides
+
+- [SafetyWing Nomad Insurance 2027: Instant Visa Letter, Coverage & Exclusions](https://nubotrip.com/safetywing-nomad-insurance-review-2027-visa-letter/)
+- [Tokyo Narita (NRT) Airport Transfer 2027: Keisei Skyliner vs N'EX vs Limousine Bus](https://nubotrip.com/tokyo-narita-skyliner-nex-limousine-bus-2027/)
+- [Osaka Kansai (KIX) to Namba & Kyoto 2027: Haruka vs Rapi:t Airport Transfer](https://nubotrip.com/osaka-kansai-haruka-rapit-airport-transfer-2027/)
+- [Bangkok Airport (BKK / DMK) Transfer, Free TDAC & 5G eSIM (2027 Guide)](https://nubotrip.com/bangkok-suvarnabhumi-don-mueang-transfer-esim-2027/)
+- [Dubai Airport (DXB) Transfer, 5G eSIM, RTA Nol Card & Desert Safari (2027)](https://nubotrip.com/dubai-airport-dxb-transfer-esim-desert-safari-2027/)
+- [Italy, Greece & Croatia Digital Nomad Visas 2027 (+ Insurance Checklist)](https://nubotrip.com/italy-greece-croatia-digital-nomad-visa-insurance-2027/)
+- [Bali Indonesia 2027 Entry: e-VOA, B211A / E33G Nomad Visa, 5G eSIM & Insurance](https://nubotrip.com/bali-indonesia-b211a-e33g-nomad-visa-esim-insurance-2027/)
+- [Mexico, Colombia & Costa Rica 2027: Digital Nomad eSIM & Insurance Kit](https://nubotrip.com/mexico-colombia-costa-rica-digital-nomad-esim-insurance-2027/)
