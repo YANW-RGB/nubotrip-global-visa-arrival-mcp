@@ -37,7 +37,7 @@ curl -X POST https://nubotrip.com/mcp \
 ```
 
 ## Run Locally (Zero Dependencies, Offline Stdio MCP)
-Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-20 (`179` canonical pages: `1` Homepage + `14` Destination Kits + `160` High-Intent EN/ZH Commercial Guides including `20` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
+Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-21 (`181` canonical pages: `1` Homepage + `14` Destination Kits + `162` High-Intent EN/ZH Commercial Guides including `20` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
 
 ```bash
 git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd nubotrip-global-visa-arrival-mcp && node mcp-server.mjs
@@ -63,7 +63,7 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 | `check_flight_delay_rights` | Statutory cash compensation eligibility under EU261, UK261, US DOT automatic cash refund rules & APAC travel insurance guidance |
 
 ### In-Browser WebMCP Tools (`nubotrip.com`)
-[`https://nubotrip.com/`](https://nubotrip.com/) also exposes **5 live WebMCP browser tools** (listed on [Awesome WebMCP Sites](https://github.com/LF3551/awesome-webmcp-sites)): 4 imperative tools via `document.modelContext.registerTool()` (`check_visa_and_arrival_card`, `compare_roaming_vs_esim`, `check_flight_delay_compensation`, `convert_travel_currency`) plus 1 declarative `toolname="configure_travel_kit"` form.  **14 Live Travel Partners**: Yesim, Saily, Airalo, Klook, KKday, Tiqets, Go City, Welcome Pickups, Radical Storage, SafetyWing, AirHelp, Compensair, Aviasales, and Kiwi.com.
+[`https://nubotrip.com/`](https://nubotrip.com/) also exposes **5 live WebMCP browser tools** (listed on [Awesome WebMCP Sites](https://github.com/LF3551/awesome-webmcp-sites)): 4 imperative tools via `document.modelContext.registerTool()` (`check_visa_and_arrival_card`, `compare_roaming_vs_esim`, `check_flight_delay_compensation`, `convert_travel_currency`) plus 1 declarative `toolname="configure_travel_kit"` form.  **16 Live Travel Partners**: Yesim, Saily, Airalo, GigSky, Klook, KKday, Tiqets, Go City, Welcome Pickups, EconomyBookings, Radical Storage, SafetyWing, AirHelp, Compensair, Aviasales, and Kiwi.com.
 
 ## Interactive Destination Travel Kits (Offline-Ready PWA)
 - [Japan](https://nubotrip.com/japan/) · [China Mainland](https://nubotrip.com/china/) · [Europe (31 Countries)](https://nubotrip.com/europe/) · [Thailand](https://nubotrip.com/thailand/) · [South Korea](https://nubotrip.com/korea/)
@@ -199,9 +199,9 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 - [2026 英国伦敦 5G eSIM + 希思罗接机与 UK261 赔 £520](https://nubotrip.com/zh/uk-london-esim-uk261-guide/)
 - [2026 瑞士防天价漫游 5G eSIM + 瑞士旅行通票攻略](https://nubotrip.com/zh/switzerland-esim-roaming-guide/)
 - [2026 外籍亲友/华人回国 240h 免签 + 支付宝外卡 + 免翻墙 eSIM](https://nubotrip.com/zh/china-inbound-240h-family-guide/)
-### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (179 Canonical English & Chinese Pages)
+### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (181 Canonical English & Chinese Pages)
 
-All 179 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
+All 181 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
 
 - [Yesim vs Airalo vs Saily vs NuboSIM eSIM Comparison 2027](https://nubotrip.com/yesim-vs-airalo-vs-saily-2027/)
 - [Best eSIM for Japan 2027 (Docomo/SoftBank/KDDI 5G)](https://nubotrip.com/best-esim-for-japan-2027/)
@@ -271,3 +271,7 @@ All 179 Canonical English & Chinese travel utility pages integrate with our zero
 - [Italy, Greece & Croatia Digital Nomad Visas 2027 (+ Insurance Checklist)](https://nubotrip.com/italy-greece-croatia-digital-nomad-visa-insurance-2027/)
 - [Bali Indonesia 2027 Entry: e-VOA, B211A / E33G Nomad Visa, 5G eSIM & Insurance](https://nubotrip.com/bali-indonesia-b211a-e33g-nomad-visa-esim-insurance-2027/)
 - [Mexico, Colombia & Costa Rica 2027: Digital Nomad eSIM & Insurance Kit](https://nubotrip.com/mexico-colombia-costa-rica-digital-nomad-esim-insurance-2027/)
+### Wave-21 2027 Cruise/In-Flight eSIM & International Car Rental Guides
+
+- [Cruise Ship & In-Flight eSIM 2027: GigSky Cruise + Land vs Ship Wi-Fi](https://nubotrip.com/cruise-ship-inflight-esim-gigsky-2027/)
+- [International Car Rental Guide 2027: IDP Rules, Insurance Traps & EconomyBookings](https://nubotrip.com/international-car-rental-idp-insurance-guide-2027/)
