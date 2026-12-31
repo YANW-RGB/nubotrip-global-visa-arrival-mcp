@@ -1,0 +1,16 @@
+{
+  "name": "nubotrip-global-visa-arrival-mcp",
+  "version": "1.0.2",
+  "description": "Standalone zero-dependency offline stdio MCP server + dataset for 11 passports x 14 destinations visa/arrival cards, roaming vs 5G eSIM, and EU261/UK261 flight delay rights.",
+  "type": "module",
+  "bin": {
+    "nubotrip-mcp": "./mcp-server.mjs"
+  },
+  "scripts": {
+    "start": "node ./mcp-server.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
