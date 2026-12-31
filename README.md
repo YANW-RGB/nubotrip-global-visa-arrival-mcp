@@ -88,3 +88,12 @@ curl -X POST https://nubotrip.com/api/mcp \
 - [South Korea 5G eSIM vs Roaming Calculator](https://nubotrip.com/korea-esim-vs-roaming/)
 - [Hong Kong & Macau 2026 Travel Kit & 5G eSIM](https://nubotrip.com/hong-kong-macau-travel-kit/)
 - [Dubai & UAE 2026 Entry Rules, DXB Transfers & 5G eSIM](https://nubotrip.com/dubai-uae-travel-kit/)
+
+
+### 2026 Airline Delay Claims, USA/UK eSIM & Airport Transfer Guides
+- [Air France & KLM Flight Delay Compensation (€250–€600)](https://nubotrip.com/air-france-klm-delay-compensation/)
+- [easyJet, Vueling & Wizz Air Delay Claim (€250–€600)](https://nubotrip.com/easyjet-vueling-wizz-delay-claim/)
+- [USA 5G eSIM vs Roaming Cost Calculator](https://nubotrip.com/usa-esim-vs-roaming/)
+- [UK 5G eSIM vs Roaming Calculator (London & Europe)](https://nubotrip.com/uk-esim-vs-roaming/)
+- [Tokyo Luggage Storage & Airport Transfers (Shinjuku/NRT)](https://nubotrip.com/tokyo-luggage-storage-transfers/)
+- [Bangkok BKK Airport Transfer, Luggage & 5G eSIM Guide](https://nubotrip.com/bangkok-airport-transfer-sim/)
