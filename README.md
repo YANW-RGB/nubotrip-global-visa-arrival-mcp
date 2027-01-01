@@ -6,6 +6,8 @@
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.YANW--RGB%2Fnubotrip-0969DA)](https://registry.modelcontextprotocol.io/v0.1/servers?search=nubotrip)
 [![Listed on Awesome WebMCP Sites](https://img.shields.io/badge/Listed_on-Awesome_WebMCP_Sites-0b6e4f)](https://github.com/LF3551/awesome-webmcp-sites)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/YANW-RGB/nubotrip-global-visa-arrival-mcp/badges/score.svg)](https://glama.ai/mcp/servers/YANW-RGB/nubotrip-global-visa-arrival-mcp)
+
 ![NuboTrip 2027 Border-Ready Travel Utility](https://nubotrip.com/og-card.jpg)
 
 > **中文简介**：免费免登录、支持飞行模式离线使用的出境通关与漫游避坑工具箱（[在线体验](https://nubotrip.com/) · [独立手机版 PWA](https://nubotrip.com/app-preview/app/)），提供 **11 本护照 × 14 国官方 0 元入境码**、**8 种矢量电源插头示意图**、**国际漫游 vs 本地 5G eSIM 省钱测算**、**离线全屏双语打车/忌口卡**及 **EU261（€250–€600）/ UK261 / US DOT 航班延误赔付核对**，并开放免 Key 远程 MCP（`https://nubotrip.com/mcp`）与结构化 JSON 数据集。
