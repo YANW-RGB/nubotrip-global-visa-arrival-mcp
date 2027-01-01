@@ -37,7 +37,7 @@ curl -X POST https://nubotrip.com/mcp \
 ```
 
 ## Run Locally (Zero Dependencies, Offline Stdio MCP)
-Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-22 (`189` canonical pages: `1` Homepage + `14` Destination Kits + `170` High-Intent EN/ZH Commercial Guides including `28` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
+Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-23 (`197` canonical pages: `1` Homepage + `14` Destination Kits + `178` High-Intent EN/ZH Commercial Guides including `28` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
 
 ```bash
 git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd nubotrip-global-visa-arrival-mcp && node mcp-server.mjs
@@ -285,3 +285,14 @@ All 181 Canonical English & Chinese travel utility pages integrate with our zero
 - [2027 国际邮轮上网省钱攻略：GigSky 海上邮轮 eSIM 对比船上天价 Wi-Fi](https://nubotrip.com/zh/cruise-ship-esim-gigsky-2027/)
 - [2027 出国自驾租车攻略：驾照翻译件 vs IDP、全险避坑与全球比价](https://nubotrip.com/zh/international-car-rental-idp-2027/)
 - [2027 SafetyWing 境外医疗险中文全评测：申根签证保单/数字游民实测](https://nubotrip.com/zh/safetywing-nomad-insurance-cn-2027/)
+
+
+### Wave-23 2027 Global eSIM Destination Guides & APAC/Australia Flight Delay Claims
+- [Best 5G eSIM for Turkey 2027 (Istanbul, Antalya, Cappadocia)](https://nubotrip.com/best-esim-for-turkey-istanbul-2027/)
+- [Best 5G eSIM for Bali & Indonesia 2027 (Telkomsel 5G & Zero IMEI Queues)](https://nubotrip.com/best-esim-for-bali-indonesia-2027/)
+- [Best 5G eSIM for Mexico 2027 (Cancun, CDMX, Tulum, Cabo)](https://nubotrip.com/best-esim-for-mexico-cancun-cdmx-2027/)
+- [Best 5G eSIM for Canada 2027 (Toronto, Vancouver + Official CAD $7 eTA)](https://nubotrip.com/best-esim-for-canada-toronto-vancouver-2027/)
+- [Best 5G eSIM for New Zealand 2027 (Auckland, Queenstown + Official NZeTA)](https://nubotrip.com/best-esim-for-new-zealand-auckland-queenstown-2027/)
+- [Unlimited Travel eSIMs in 2027: Holafly vs Saily vs Airalo vs Yesim FUP & Price Comparison](https://nubotrip.com/holafly-vs-saily-vs-airalo-vs-yesim-unlimited-esim-2027/)
+- [Qantas, Jetstar & Virgin Australia Delay / Cancellation Rights (2027 Guide)](https://nubotrip.com/qantas-jetstar-virgin-australia-flight-delay-refund-2027/)
+- [Scoot, AirAsia & Cebu Pacific Delay / Cancellation Rights (2027 Guide)](https://nubotrip.com/scoot-airasia-cebu-pacific-flight-delay-refund-2027/)
