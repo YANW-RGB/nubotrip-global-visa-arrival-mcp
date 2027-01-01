@@ -37,7 +37,7 @@ curl -X POST https://nubotrip.com/mcp \
 ```
 
 ## Run Locally (Zero Dependencies, Offline Stdio MCP)
-Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-21 (`181` canonical pages: `1` Homepage + `14` Destination Kits + `162` High-Intent EN/ZH Commercial Guides including `20` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
+Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-22 (`189` canonical pages: `1` Homepage + `14` Destination Kits + `170` High-Intent EN/ZH Commercial Guides including `28` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
 
 ```bash
 git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd nubotrip-global-visa-arrival-mcp && node mcp-server.mjs
@@ -275,3 +275,13 @@ All 181 Canonical English & Chinese travel utility pages integrate with our zero
 
 - [Cruise Ship & In-Flight eSIM 2027: GigSky Cruise + Land vs Ship Wi-Fi](https://nubotrip.com/cruise-ship-inflight-esim-gigsky-2027/)
 - [International Car Rental Guide 2027: IDP Rules, Insurance Traps & EconomyBookings](https://nubotrip.com/international-car-rental-idp-insurance-guide-2027/)
+### Wave-22 2027 Native Chinese Outbound Guides (中文出境攻略 Wave-22)
+
+- [2027 东京成田/羽田机场进市区攻略：Skyliner、N’EX、西瓜卡与 5G eSIM](https://nubotrip.com/zh/tokyo-narita-haneda-skyliner-suica-2027/)
+- [2027 大阪关西机场（KIX）到难波/京都攻略：Haruka、Rapi:t 与 eSIM](https://nubotrip.com/zh/japan-osaka-kyoto-haruka-esim-2027/)
+- [2027 泰国曼谷/普吉/清迈自由行：免签 TDAC、机场接机避坑与 5G eSIM](https://nubotrip.com/zh/bangkok-phuket-chiangmai-transfer-esim-2027/)
+- [2027 新加坡免签 30 天全攻略：SGAC 电子入境卡、樟宜交通与 5G eSIM](https://nubotrip.com/zh/singapore-changi-transfer-esim-pass-2027/)
+- [2027 韩国首尔自由行：仁川机场 AREX 直通列车、明洞弘大交通与 5G eSIM](https://nubotrip.com/zh/korea-incheon-arex-seoul-esim-2027/)
+- [2027 国际邮轮上网省钱攻略：GigSky 海上邮轮 eSIM 对比船上天价 Wi-Fi](https://nubotrip.com/zh/cruise-ship-esim-gigsky-2027/)
+- [2027 出国自驾租车攻略：驾照翻译件 vs IDP、全险避坑与全球比价](https://nubotrip.com/zh/international-car-rental-idp-2027/)
+- [2027 SafetyWing 境外医疗险中文全评测：申根签证保单/数字游民实测](https://nubotrip.com/zh/safetywing-nomad-insurance-cn-2027/)
