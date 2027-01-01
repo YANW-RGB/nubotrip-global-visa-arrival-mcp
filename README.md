@@ -43,7 +43,7 @@ curl -X POST https://nubotrip.com/mcp \
 ```
 
 ## Run Locally (Zero Dependencies, Offline Stdio MCP)
-Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and Wave-23 (`197` canonical pages: `1` Homepage + `14` Destination Kits + `178` High-Intent EN/ZH Commercial Guides including `28` native `zh-CN` outbound guides + About/Contact/Privacy/Terms):
+Run offline on **Node.js >= 18** with zero npm dependencies directly against local `travel-dossier.json` — alongside the zero-auth Remote HTTP MCP option (`https://nubotrip.com/mcp`) and **256** canonical English & `zh-CN` travel guides (`https://nubotrip.com/sitemap.xml`, `0` truncated titles) across `14` core destination kits + global entry & airline claim hubs:
 
 ```bash
 git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd nubotrip-global-visa-arrival-mcp && node mcp-server.mjs
@@ -82,6 +82,13 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 - LLM Summary (`llms.txt`): https://nubotrip.com/llms.txt
 - Hugging Face Open Dataset: https://huggingface.co/datasets/zweier/global-visa-arrival-cards-travel-utilities-2026
 - Sister 5G eSIM Platform: https://nubosim.com/
+
+
+## January 2027 Update (256 Canonical Travel Guides & 2027 Official Portals)
+- **256 Canonical English & `zh-CN` Travel Guides**: Live in [`sitemap.xml`](https://nubotrip.com/sitemap.xml) with `0` truncated titles across bilateral entry, eSIM vs carrier roaming, airport transfers, and airline compensation.
+- **2027 Official Arrival Cards & Scam-Free e-Visa Portals**: Direct official zero-markup links for **Thailand TDAC**, **Visit Japan Web**, **South Korea e-Arrival Card** (`e-arrivalcard.go.kr`), **Malaysia MDAC**, **Bali All Indonesia Card**, **Philippines eTravel**, **Cambodia CeA**, **India e-Visa**, **Sri Lanka ETA**, **Egypt e-Visa**, **Kenya eTA**, **New Zealand NZeTA / NZTD**, **Canada eTA**, **UK ETA (£16)**, and **EU EES / ETIAS**.
+- **Live Zero-Auth API & Remote MCP**: Open CC-BY-4.0 JSON API at `https://nubotrip.com/api/public/travel-dossier.json` & Streamable HTTP MCP Server at `https://nubotrip.com/api/mcp` (primary alias `https://nubotrip.com/mcp`).
+- **Standalone Offline Mobile PWA**: Airplane-mode ready Travel Pass, bilingual Taxi/Allergy Card, FX & DCC trap checker at [`https://nubotrip.com/app-preview/app/`](https://nubotrip.com/app-preview/app/).
 
 ## 2026 High-Intent Entry & Flight Compensation Guides
 - [Thailand TDAC 2026 Free Official Portal Guide](https://nubotrip.com/thailand-tdac/)
@@ -205,9 +212,9 @@ git clone https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp.git && cd
 - [2026 英国伦敦 5G eSIM + 希思罗接机与 UK261 赔 £520](https://nubotrip.com/zh/uk-london-esim-uk261-guide/)
 - [2026 瑞士防天价漫游 5G eSIM + 瑞士旅行通票攻略](https://nubotrip.com/zh/switzerland-esim-roaming-guide/)
 - [2026 外籍亲友/华人回国 240h 免签 + 支付宝外卡 + 免翻墙 eSIM](https://nubotrip.com/zh/china-inbound-240h-family-guide/)
-### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (181 Canonical English & Chinese Pages)
+### 2027 eSIM Comparisons, Digital Nomad Visas, Ski Travel & Airline Claims (Wave-13–15 Highlights · 256 Total Canonical English & Chinese Pages)
 
-All 181 Canonical English & Chinese travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp`.
+All **256** canonical English & `zh-CN` travel utility pages integrate with our zero-auth Remote MCP server at `https://nubotrip.com/mcp` (`https://nubotrip.com/api/mcp`) and open JSON API.
 
 - [Yesim vs Airalo vs Saily vs NuboSIM eSIM Comparison 2027](https://nubotrip.com/yesim-vs-airalo-vs-saily-2027/)
 - [Best eSIM for Japan 2027 (Docomo/SoftBank/KDDI 5G)](https://nubotrip.com/best-esim-for-japan-2027/)
